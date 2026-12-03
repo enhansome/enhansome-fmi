@@ -405,7 +405,7 @@
                     "open_issues": 23,
                     "owner": "JuliaFMI",
                     "repo": "FMI.jl",
-                    "stars": 98,
+                    "stars": 97,
                     "topics": [
                       "co-simulation",
                       "fmi",
@@ -430,8 +430,8 @@
                     "id": 370655689,
                     "language": "Julia",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T15:12:41Z",
-                    "open_issues": 14,
+                    "last_commit": "2026-12-01T23:35:59Z",
+                    "open_issues": 15,
                     "owner": "JuliaFMI",
                     "repo": "FMIFlux.jl",
                     "stars": 63,
@@ -642,7 +642,7 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-12-01T16:57:43Z",
-                "open_issues": 22,
+                "open_issues": 23,
                 "owner": "modelica",
                 "repo": "Reference-FMUs",
                 "stars": 244,
@@ -730,7 +730,7 @@
                 "open_issues": 23,
                 "owner": "JuliaFMI",
                 "repo": "FMI.jl",
-                "stars": 98,
+                "stars": 97,
                 "topics": [
                   "co-simulation",
                   "fmi",
@@ -810,7 +810,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:50:03.888Z",
+    "last_updated": "2026-12-03T00:58:31.903Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Functional Mock-up Interface (FMI) libraries, tools and resources.",
